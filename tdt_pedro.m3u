@@ -1,0 +1,88 @@
+#EXTM3U
+
+########## NACIONALES ##########
+
+#EXTINF:-1 tvg-id="La1.es" group-title="Nacionales",La 1 HD
+https://rtvelivestream.akamaized.net/rtvesec/la1/la1_main.m3u8
+
+#EXTINF:-1 tvg-id="La2.es" group-title="Nacionales",La 2 HD
+https://rtvelivestream.akamaized.net/rtvesec/la2/la2_main.m3u8
+
+#EXTINF:-1 tvg-id="Antena3.es" group-title="Nacionales",Antena 3 HD
+https://live.atresmedia.com/antena3/master.m3u8
+
+#EXTINF:-1 tvg-id="Cuatro.es" group-title="Nacionales",Cuatro HD
+https://mdslivehls-i.akamaihd.net/hls/live/2002821/cuatro/master.m3u8
+
+#EXTINF:-1 tvg-id="Telecinco.es" group-title="Nacionales",Telecinco HD
+https://mdslivehls-i.akamaihd.net/hls/live/2002820/telecinco/master.m3u8
+
+#EXTINF:-1 tvg-id="LaSexta.es" group-title="Nacionales",La Sexta HD
+https://live.atresmedia.com/lasexta/master.m3u8
+
+
+#EXTINF:-1 tvg-id="Atreseries.es" group-title="Nacionales",Atreseries
+https://live.atresmedia.com/atreseries/master.m3u8
+
+#EXTINF:-1 tvg-id="Mega.es" group-title="Nacionales",Mega
+https://live.atresmedia.com/mega/master.m3u8
+
+#EXTINF:-1 tvg-id="Neox.es" group-title="Nacionales",Neox
+https://live.atresmedia.com/neox/master.m3u8
+
+#EXTINF:-1 tvg-id="Nova.es" group-title="Nacionales",Nova
+https://live.atresmedia.com/nova/master.m3u8
+
+#EXTINF:-1 tvg-id="FDF.es" group-title="Nacionales",FDF
+https://mdslivehls-i.akamaihd.net/hls/live/2002822/fdf/master.m3u8
+
+#EXTINF:-1 tvg-id="Energy.es" group-title="Nacionales",Energy
+https://mdslivehls-i.akamaihd.net/hls/live/2002823/energy/master.m3u8
+
+#EXTINF:-1 tvg-id="BeMad.es" group-title="Nacionales",BeMad
+https://mdslivehls-i.akamaihd.net/hls/live/2002824/bemad/master.m3u8
+
+#EXTINF:-1 tvg-id="DMAX.es" group-title="Nacionales",DMAX
+https://dmax-espana-live.flumotion.com/dmax-espana-live/master.m3u8
+
+#EXTINF:-1 tvg-id="DKISS.es" group-title="Nacionales",DKISS
+https://d2tr4gdfol9ja.cloudfront.net/master.m3u8
+
+#EXTINF:-1 tvg-id="Clan.es" group-title="Nacionales",Clan HD
+https://rtvelivestream.akamaized.net/rtvesec/clan/clan_main.m3u8
+
+#EXTINF:-1 tvg-id="24h.es" group-title="Nacionales",24h HD
+https://rtvelivestream.akamaized.net/rtvesec/24h/24h_main.m3u8
+
+#EXTINF:-1 tvg-id="Teledeporte.es" group-title="Nacionales",Teledeporte HD
+https://rtvelivestream.akamaized.net/rtvesec/tdp/tdp_main.m3u8
+
+
+########## ANDALUCÍA ##########
+
+#EXTINF:-1 tvg-id="CanalSurAndalucia.es" group-title="Andalucía",Canal Sur HD
+https://cdnlive.shooowit.net/rtvalive/channel1.smil/playlist.m3u8
+
+
+########## SEVILLA (LOCALES) ##########
+
+#EXTINF:-1 tvg-id="7TVSevilla.es" group-title="Sevilla",7TV Sevilla
+https://cloudtv.provideo.es/live/7tvsevilla-livestream.m3u8
+
+#EXTINF:-1 tvg-id="PTVSevilla.es" group-title="Sevilla",PTV Sevilla
+https://streaming.ptvtelecom.com/hls/ptvsevilla.m3u8
+
+#EXTINF:-1 tvg-id="LocalMediaTV.es" group-title="Sevilla",Local Media TV
+https://cloudtv.provideo.es/live/localmediatv-livestream.m3u8
+
+
+########## HOGAR / REFORMAS ##########
+
+#EXTINF:-1 tvg-id="Decasa.es" group-title="Hogar",Decasa
+https://rakuten-eu-streaming.akamaized.net/decasa/master.m3u8
+
+#EXTINF:-1 tvg-id="HogarUtil.es" group-title="Hogar",Hogar Útil
+https://rakuten-eu-streaming.akamaized.net/hogarutil/master.m3u8
+
+#EXTINF:-1 tvg-id="HGTVLatino.es" group-title="Hogar",HGTV Latino
+https://dai2.xumo.com/amagi_hls_data_xumo1212A-hgtv/CDN/playlist.m3u8

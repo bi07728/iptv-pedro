@@ -1,0 +1,38 @@
+https://docs.google.com/do<?xml version="1.0" encoding="UTF-8"?>
+<tv generator-info-name="EPG Pedro" generator-info-url="https://tdtchannels.com">
+
+  <!-- NACIONALES -->
+  <channel id="La1.es"><display-name>La 1 HD</display-name></channel>
+  <channel id="La2.es"><display-name>La 2 HD</display-name></channel>
+  <channel id="Antena3.es"><display-name>Antena 3 HD</display-name></channel>
+  <channel id="LaSexta.es"><display-name>La Sexta HD</display-name></channel>
+  <channel id="Telecinco.es"><display-name>Telecinco HD</display-name></channel>
+  <channel id="Cuatro.es"><display-name>Cuatro HD</display-name></channel>
+  <channel id="Atreseries.es"><display-name>Atreseries</display-name></channel>
+  <channel id="Mega.es"><display-name>Mega</display-name></channel>
+  <channel id="Neox.es"><display-name>Neox</display-name></channel>
+  <channel id="Nova.es"><display-name>Nova</display-name></channel>
+  <channel id="FDF.es"><display-name>FDF</display-name></channel>
+  <channel id="Energy.es"><display-name>Energy</display-name></channel>
+  <channel id="BeMad.es"><display-name>BeMad</display-name></channel>
+  <channel id="DMAX.es"><display-name>DMAX</display-name></channel>
+  <channel id="DKISS.es"><display-name>DKISS</display-name></channel>
+  <channel id="Clan.es"><display-name>Clan HD</display-name></channel>
+  <channel id="24h.es"><display-name>24h HD</display-name></channel>
+  <channel id="Teledeporte.es"><display-name>Teledeporte HD</display-name></channel>
+
+  <!-- ANDALUCÍA -->
+  <channel id="CanalSurAndalucia.es"><display-name>Canal Sur HD</display-name></channel>
+
+  <!-- SEVILLA -->
+  <channel id="7TVSevilla.es"><display-name>7TV Sevilla</display-name></channel>
+  <channel id="PTVSevilla.es"><display-name>PTV Sevilla</display-name></channel>
+  <channel id="LocalMediaTV.es"><display-name>Local Media TV</display-name></channel>
+
+  <!-- HOGAR -->
+  <channel id="Decasa.es"><display-name>Decasa</display-name></channel>
+  <channel id="HogarUtil.es"><display-name>Hogar Útil</display-name></channel>
+  <channel id="HGTVLatino.es"><display-name>HGTV Latino</display-name></channel>
+
+</tv>
+cument/d/1k7n3aAnIXu0fwIZkwJu3cOjwxGOYsVqierMmAXpVE0g/edit?usp=sharing
